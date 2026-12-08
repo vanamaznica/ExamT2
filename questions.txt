@@ -1,0 +1,20 @@
+History|When did World War II end?|1945;1939;1918;1950|1
+History|Who was the first president of the USA?|George Washington;Abraham Lincoln;John Kennedy;Thomas Jefferson|1
+History|Where did the ancient Olympic Games originate?|Greece;Italy;Egypt;France|1
+History|Who built the pyramids of Giza?|Ancient Egyptians;Romans;Greeks;Persians|1
+History|In which year did Ukraine declare independence?|1991;1989;1995;2000|1
+Geography|What is the capital of France?|Paris;London;Berlin;Rome|1
+Geography|Which is the largest ocean?|Pacific Ocean;Atlantic Ocean;Indian Ocean;Arctic Ocean|1
+Geography|Which continent is Egypt located in?|Africa;Europe;Asia;Australia|1
+Geography|What is the capital of Ukraine?|Kyiv;Odesa;Lviv;Kharkiv|1
+Geography|Which country is famous for the city of Tokyo?|Japan;China;South Korea;Thailand|1
+Biology|How many legs does a spider have?|8;6;4;10|1
+Biology|Which organ pumps blood through the body?|Heart;Lungs;Brain;Stomach|1
+Biology|What do plants need for photosynthesis?|Sunlight;Plastic;Sand;Metal|1
+Biology|Which animal is a mammal?|Dolphin;Shark;Crocodile;Trout|1
+Biology|What gas do humans need to breathe?|Oxygen;Carbon dioxide;Nitrogen;Hydrogen|1
+History|Which ancient civilization built the Colosseum?|Romans;Greeks;Egyptians;Mayans|1
+Geography|Which is the largest continent?|Asia;Europe;Africa;Australia|1
+Biology|How many chambers does a human heart have?|4;2;3;5|1
+History|Who was the first person to walk on the Moon?|Neil Armstrong;Yuri Gagarin;Buzz Aldrin;John Glenn|1
+Geography|Which river flows through Egypt?|Nile;Amazon;Danube;Thames|1
